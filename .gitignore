@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# JetBrains IDE
+.idea
+
+# Compiled extensions
+*.pyd
+*.so
+*.dll
+*.dylib
+
+# Rust build artifacts
+target/
+Cargo.lock
+
+# C++ build artifacts
+*.o
+*.obj

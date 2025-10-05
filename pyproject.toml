@@ -1,0 +1,20 @@
+[project]
+name = "python-bindings-examples"
+version = "0.1.0"
+description = "Python bindings examples with C++ and Rust"
+requires-python = ">=3.8"
+dependencies = [
+    "maturin>=1.9.5",
+    "pybind11>=2.11.0",
+    "setuptools>=75.3.2",
+]
+
+[build-system]
+requires = ["maturin>=1.0,<2.0"]
+build-backend = "maturin"
+
+[tool.maturin]
+features = ["pyo3/extension-module"]
+
+[tool.setuptools]
+py-modules = []
