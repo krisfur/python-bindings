@@ -4,7 +4,7 @@ from pybind11.setup_helpers import Pybind11Extension, build_ext
 ext_modules = [
     Pybind11Extension(
         "cpp_bindings",
-        ["cpp_bindings.cpp"],
+        ["cpp_src/cpp_bindings.cpp"],
         extra_compile_args=["-O3", "-std=c++17"],
     ),
 ]
